@@ -1,0 +1,227 @@
+{
+  "bmw": [
+    {
+      "id": 1,
+      "model": "BMW 3 Series (G20)",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/bmw1.webp",
+      "year": 2019,
+      "hp": 255,
+      "priceEstimate": "$35,000 - $50,000"
+    },
+    {
+      "id": 2,
+      "model": "BMW M3 (G80)",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/bmw2.jpg",
+      "year": 2021,
+      "hp": 503,
+      "priceEstimate": "$70,000 - $90,000"
+    },
+    {
+      "id": 3,
+      "model": "BMW X5",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/bmw3.webp",
+      "year": 2020,
+      "hp": 335,
+      "priceEstimate": "$60,000 - $80,000"
+    }
+  ],
+  "mercedes": [
+    {
+      "id": 4,
+      "model": "Mercedes C-Class",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/mers1.webp",
+      "year": 2020,
+      "hp": 255,
+      "priceEstimate": "$40,000 - $55,000"
+    },
+    {
+      "id": 5,
+      "model": "Mercedes S-Class",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/mers2.jpg",
+      "year": 2021,
+      "hp": 429,
+      "priceEstimate": "$95,000 - $140,000"
+    },
+    {
+      "id": 6,
+      "model": "Mercedes GLE",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/mers3.jpg",
+      "year": 2020,
+      "hp": 362,
+      "priceEstimate": "$55,000 - $75,000"
+    }
+  ],
+  "chevrolet": [
+    {
+      "id": 7,
+      "model": "Chevrolet Camaro",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/chevrole1.jpg",
+      "year": 2018,
+      "hp": 275,
+      "priceEstimate": "$30,000 - $45,000"
+    },
+    {
+      "id": 8,
+      "model": "Chevrolet Corvette",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/chevrole2.jpeg",
+      "year": 2020,
+      "hp": 495,
+      "priceEstimate": "$60,000 - $90,000"
+    },
+    {
+      "id": 9,
+      "model": "Chevrolet Impala",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/chevrole3.jpg",
+      "year": 2016,
+      "hp": 305,
+      "priceEstimate": "$15,000 - $30,000"
+    }
+  ],
+  "lexus": [
+    {
+      "id": 10,
+      "model": "Lexus RX",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/lexus1.jpg",
+      "year": 2021,
+      "hp": 295,
+      "priceEstimate": "$45,000 - $60,000"
+    },
+    {
+      "id": 11,
+      "model": "Lexus IS",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/lexus2.jpg",
+      "year": 2019,
+      "hp": 260,
+      "priceEstimate": "$35,000 - $50,000"
+    },
+    {
+      "id": 12,
+      "model": "Lexus LS",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/lexus3.jpg",
+      "year": 2020,
+      "hp": 416,
+      "priceEstimate": "$75,000 - $100,000"
+    }
+  ],
+  "all": [
+    {
+      "id": 13,
+      "model": "BMW 3 Series (G20)",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/bmw1.webp",
+      "year": 2019,
+      "hp": 255,
+      "priceEstimate": "$35,000 - $50,000"
+    },
+    {
+      "id": 14,
+      "model": "BMW M3 (G80)",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/bmw2.jpg",
+      "year": 2021,
+      "hp": 503,
+      "priceEstimate": "$70,000 - $90,000"
+    },
+    {
+      "id": 15,
+      "model": "BMW X5",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/bmw3.webp",
+      "year": 2020,
+      "hp": 335,
+      "priceEstimate": "$60,000 - $80,000"
+    },
+    {
+      "id": 16,
+      "model": "Mercedes C-Class",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/mers1.webp",
+      "year": 2020,
+      "hp": 255,
+      "priceEstimate": "$40,000 - $55,000"
+    },
+    {
+      "id": 17,
+      "model": "Mercedes S-Class",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/mers2.jpg",
+      "year": 2021,
+      "hp": 429,
+      "priceEstimate": "$95,000 - $140,000"
+    },
+    {
+      "id": 18,
+      "model": "Mercedes GLE",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/mers3.jpg",
+      "year": 2020,
+      "hp": 362,
+      "priceEstimate": "$55,000 - $75,000"
+    },
+    {
+      "id": 19,
+      "model": "Chevrolet Camaro",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/chevrole1.jpg",
+      "year": 2018,
+      "hp": 275,
+      "priceEstimate": "$30,000 - $45,000"
+    },
+    {
+      "id": 20,
+      "model": "Chevrolet Corvette",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/chevrole2.jpeg",
+      "year": 2020,
+      "hp": 495,
+      "priceEstimate": "$60,000 - $90,000"
+    },
+    {
+      "id": 21,
+      "model": "Chevrolet Impala",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/chevrole3.jpg",
+      "year": 2016,
+      "hp": 305,
+      "priceEstimate": "$15,000 - $30,000"
+    },
+    {
+      "id": 22,
+      "model": "Lexus RX",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/lexus1.jpg",
+      "year": 2021,
+      "hp": 295,
+      "priceEstimate": "$45,000 - $60,000"
+    },
+    {
+      "id": 23,
+      "model": "Lexus IS",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/lexus2.jpg",
+      "year": 2019,
+      "hp": 260,
+      "priceEstimate": "$35,000 - $50,000"
+    },
+    {
+      "id": 24,
+      "model": "Lexus LS",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/lexus3.jpg",
+      "year": 2020,
+      "hp": 416,
+      "priceEstimate": "$75,000 - $100,000"
+    }
+  ],
+  "banners": [
+    {
+      "id": 25,
+      "model": "BMW M3 (G80)",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/banner1.jpg",
+      "year": 2021,
+      "hp": 503
+    },
+    {
+      "id": 26,
+      "model": "Mercedes S-Class",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/banner2.webp",
+      "year": 2021,
+      "hp": 429
+    },
+    {
+      "id": 27,
+      "model": "Chevrolet Corvette",
+      "image": "https://raw.githubusercontent.com/abdurahmon97v/cars/refs/heads/main/banner3.jpg",
+      "year": 2020,
+      "hp": 495
+    }
+  ]
+}
